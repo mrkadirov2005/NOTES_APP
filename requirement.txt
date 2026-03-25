@@ -1,0 +1,96 @@
+Codefy Tasks | Interview
+
+🚀 LOYIHA: Real-time Collaborative Notes App
+
+🎯 Loyiha haqida
+Sizga berilayotgan vazifa — Google Docs mini versiyasi yaratish.
+Bu oddiy CRUD loyiha emas.
+Bu loyiha orqali sizning:
+
+real-time ishlash qobiliyatingiz
+architecture tushunchangiz
+clean code yozishingiz
+baholanadi.
+
+📌 Maqsad
+Foydalanuvchilar:
+
+tizimga kiradi (login/register)
+note (hujjat) yaratadi
+boshqa userlarni note’ga qo‘shadi
+va bir vaqtning o‘zida bitta note ustida ishlaydi
+
+⚙️ Asosiy funksiyalar
+
+🔐 1. Auth
+
+Register / Login
+JWT orqali autentifikatsiya
+
+📝 2. Notes (CRUD)
+
+Note yaratish
+Tahrirlash (edit)
+O‘chirish (delete)
+
+👥 3. Collaboration (MUHIM)
+
+Boshqa userni note’ga qo‘shish
+Bir nechta user bitta note ustida ishlay olishi
+
+⚡ 4. Real-time (ENG MUHIM 🔥)
+
+O‘zgarishlar darhol ko‘rinishi kerak
+WebSocket (Socket.io) ishlatish tavsiya etiladi
+
+📜 5. Version (mini)
+
+Oxirgi o‘zgarishlarni saqlash (kamida 5 ta)
+
+💡 Qo‘shimcha (Bonus)
+Quyidagilar sizni ajratib turadi:
+
+🔥 Cursor position (kim qayerda yozayapti)
+🔥 Online userlar ko‘rinishi
+🔥 Comment system
+🔥 Debounce (optimizatsiya)
+Texnologiya talablari
+
+Backend:
+
+Node.js (Express)
+WebSocket (Socket.io)
+JWT
+
+Frontend:
+
+React yoki Next.js
+
+Database:
+
+MongoDB yoki PostgreSQL
+
+⏳ Muddat
+
+24 soat (1 kun)
+
+📦 Topshirish talablari
+
+GitHub repository
+README (qanday ishga tushirish yozilgan bo‘lishi kerak)
+Live demo (agar bo‘lsa — plus)
+
+📊 Baholash mezonlari
+
+✅ Real-time ishlashi
+✅ Code sifati (clean code)
+✅ Loyihaning to‘liq ishlashi
+✅ UI/UX
+✅ Arxitektura
+
+❌ Rad etilish sabablari:
+
+WebSocket yo‘q (fake realtime)
+Auth ishlamaydi
+Faqat frontend
+Code tartibsiz

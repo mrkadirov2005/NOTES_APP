@@ -1,0 +1,19 @@
+backend:
+Express:
+ index.js -main file
+ modules:
+    controllers (folder)-for controllers
+    services-(folder) -for services
+    repositories (folder)-for database actions
+migrations (folder)-for database migrations
+database ORM: drizzle orm
+sequilize for database migrations
+websocket 
+.env required 
+
+
+Frontend:
+React,
+react-query
+react-router-dom
+ShadCn Ui with Tailwind
