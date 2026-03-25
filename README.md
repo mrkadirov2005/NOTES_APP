@@ -16,6 +16,11 @@ Full-stack prototype matching the provided requirements and UI mock. The project
 
 ## Getting started
 
+Choose one of the following options:
+
+1. Local development (no Docker)
+2. Docker Compose (full stack in containers)
+
 ### 1) Backend
 
 ```bash
@@ -52,6 +57,8 @@ Services:
 - Postgres on `5432`
 - Backend on `4000`
 - Frontend on `5173`
+
+No local `.env` files are required for Docker because `docker-compose.yml` provides all needed environment variables.
 
 If you need a clean DB reset:
 
